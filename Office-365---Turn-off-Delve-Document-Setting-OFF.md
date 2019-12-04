@@ -7,9 +7,15 @@ Mark Kashman - Senior Product Manager on the SharePoint team explains the securi
 
 After reading about Delve and how it works, if you still don't like what it does there are solutions to mitigate the concern. 
 
-The first solution is a continuation article that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to implement something quick and easy.
+`<table><thead><tr><td>Benefits<td><td>Cons</td></thead>`
 
-The second solution is an addition I've added to the first solution but instead of using a SharePoint list, I use Graph AD to loop through the collection of users. I think this solution is best for someone that wants to turn off completely the setting and not worry about maintaining a SharePoint list. 
+The first solution is a continuation article that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to disable the Delve setting for specific users. But what if you want to run it against all your AD users?
+
+
+
+That is where the second solution comes in:
+This uses the same concept as the first solution but instead of using a SharePoint list, we Graph Azure AD to loop through the collection of AD users. I think this solution is best for someone that wants to turn off completely the setting and not worry about maintaining a SharePoint list.
+
 
 
 
