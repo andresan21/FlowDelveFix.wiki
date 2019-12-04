@@ -7,6 +7,9 @@ Mark Kashman - Senior Product Manager on the SharePoint team explains the securi
 
 After reading about Delve and how it works, if you still don't like what it does there are solutions to mitigate the concern. 
 
+## The first solution:
+This is a continuation of the [Article](https://www.anupams.net/disable-delve-for-selected-users-using-powershell-ms-flow/) that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to disable the Delve setting for specific users. But what if you want to run it against all your AD users?
+
 ### Benefits
 -Disable specific users.
 -Ability to set disabled true or false on the SharePoint List. 
@@ -15,11 +18,17 @@ After reading about Delve and how it works, if you still don't like what it does
 -Dependable on SharePoint (If it gets renamed, removed, it will cause interruptions)  
 -Maintaining SharePoint List
 
-## The first solution:
-This is a continuation of the [Article](https://www.anupams.net/disable-delve-for-selected-users-using-powershell-ms-flow/) that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to disable the Delve setting for specific users. But what if you want to run it against all your AD users?
 
 ## That is where the second solution comes in:
 This uses the same concept as the first solution but instead of using a SharePoint list, we Graph Azure AD to loop through the collection of AD users. OR if we want to target specific users we can create an O365 group and use that instead. I think this solution is best for someone that wants to turn off completely the setting and not worry about depending on other things.
+
+### Benefits
+-Disable specific users
+-Disable all users. 
+-Not dependable on SharePoint (If opted for Office 365 Group). 
+
+### Cons
+Can't think of any. 
 
 In order to get access to the AD user properties and the O365 members, you will need to add an additional API permission "Access Azure Service Management as organization users (preview)" and give it delegated access then grant admin consent. 
 
@@ -31,13 +40,5 @@ Visit: https://developer.microsoft.com/en-us/graph/graph-explorer# and run a que
 (This will be used on the flow to get our members of the group)
 
 As the last step download the template I have provided [here](https://github.com/andresan21/FlowDelveFix/blob/master/DisableDelveUsers.zip) then import into your tenant and fill out all the variables required such as TenantID, ClientID, ClientSecret and if you are using a SharePoint list type in the correct URL for the SharePoint connection and list address. 
-
-### Benefits
--Disable specific users
--Disable all users. 
--Not dependable on SharePoint (If opted for Office 365 Group). 
-
-### Cons
-Can't think of any. 
 
  
