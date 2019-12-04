@@ -42,7 +42,9 @@ Visit: https://developer.microsoft.com/en-us/graph/graph-explorer# and run a que
 "https://graph.microsoft.com/v1.0/groups/a85af997-8048-4a2d-9fb7-caea0a3d09a8/members"
 (This will be used on the flow to get our members of the group)
 
-As the last step download the template I have provided [here](https://github.com/andresan21/FlowDelveFix/blob/master/DisableDelveUsers.zip) then import into your tenant and fill out all the variables required such as TenantID, ClientID, ClientSecret and if you are using a SharePoint list type in the correct URL for the SharePoint connection and list address. 
+As the last step download the template I have provided [here](https://github.com/andresan21/FlowDelveFix/blob/master/DisableDelveUsers.zip) then import into your tenant and fill out all the variables required such as TenantID, ClientID, ClientSecret and if you are using a SharePoint list type in the correct URL for the SharePoint connection and list address. Keep in mind that this example contains multiple ways to achieve the same outcome, delete the steps that are not needed for your outcome.
 
- 
+
+
+##  Flow process screenshot:
 ![](https://raw.githubusercontent.com/andresan21/FlowDelveFix/master/Flow.png)
