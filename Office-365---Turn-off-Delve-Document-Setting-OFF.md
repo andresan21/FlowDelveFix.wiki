@@ -21,6 +21,15 @@ This is a continuation of the [Article](https://www.anupams.net/disable-delve-fo
 ## That is where the second solution comes in:
 This uses the same concept as the first solution but instead of using a SharePoint list, we Graph Azure AD to loop through the collection of AD users. OR if we want to target specific users we can create an O365 group and use that instead. I think this solution is best for someone that wants to turn off completely the setting and not worry about depending on other things.
 
+In order to get access to the AD user properties and the O365 members, you will need to add an additional API permission "Access Azure Service Management as organization users (preview)" and give it delegated access then grant admin consent. 
+
+To get the O365 group ID there were many ways to get it and out of all of them, I think this way was the easiest. 
+Visit: https://developer.microsoft.com/en-us/graph/graph-explorer# and run a query with "https://graph.microsoft.com/v1.0/groups". This will give you a list of groups on the tenant. From here simply find the group and locate the id property from the JSON object. You should be left with something like this:
+
+https://graph.microsoft.com/v1.0/groups/a85af997-8048-4a2d-9fb7-caea0a3d09a8/members (This will be used on the flow to get our members of the group)
+
+
+make sure that the query has Group.ReadAll and Group.ReadWriteAll permissions. 
 ### Benefits
 -Disable specific users
 -Disable all users. 
