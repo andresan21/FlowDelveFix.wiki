@@ -45,3 +45,4 @@ Visit: https://developer.microsoft.com/en-us/graph/graph-explorer# and run a que
 As the last step download the template I have provided [here](https://github.com/andresan21/FlowDelveFix/blob/master/DisableDelveUsers.zip) then import into your tenant and fill out all the variables required such as TenantID, ClientID, ClientSecret and if you are using a SharePoint list type in the correct URL for the SharePoint connection and list address. 
 
  
+![](https://raw.githubusercontent.com/andresan21/FlowDelveFix/master/Flow.png)
