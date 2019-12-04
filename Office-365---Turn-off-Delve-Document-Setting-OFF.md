@@ -9,17 +9,17 @@ After reading about Delve and how it works, if you still don't like what it does
 
 ### Benefits
 -Disable specific users.
+-Ability to set disabled true or false on the SharePoint List. 
 
 ### Cons
 -Dependable on SharePoint (If it gets renamed, removed, it will cause interruptions)  
 -Maintaining SharePoint List
 
 ## The first solution:
-This is a continuation of the [Article](https://www.anupams.net/disable-delve-for-selected-users-using-powershell-ms-flow/)that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to disable the Delve setting for specific users. But what if you want to run it against all your AD users?
+This is a continuation of the [Article] (https://www.anupams.net/disable-delve-for-selected-users-using-powershell-ms-flow/)that I listed which uses Flow and a SharePoint List. This is a great solution if you are looking to disable the Delve setting for specific users. But what if you want to run it against all your AD users?
 
 ## That is where the second solution comes in:
 This uses the same concept as the first solution but instead of using a SharePoint list, we Graph Azure AD to loop through the collection of AD users. OR if we want to target specific users we can create an O365 group and use that instead. I think this solution is best for someone that wants to turn off completely the setting and not worry about depending on other things.
-
 
 ### Benefits
 -Disable specific users
