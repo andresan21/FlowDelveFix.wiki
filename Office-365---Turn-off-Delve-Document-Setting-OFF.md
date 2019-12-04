@@ -46,5 +46,8 @@ As the last step download the template I have provided [here](https://github.com
 
 
 
-##  Flow process screenshot:
+##  Flow process:
 ![](https://raw.githubusercontent.com/andresan21/FlowDelveFix/master/Flow.png)
+
+## SP List settings:
+![](https://raw.githubusercontent.com/andresan21/FlowDelveFix/master/SP%20List.png)
